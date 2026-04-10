@@ -73,14 +73,15 @@ export default function Component6() {
       </div>
 
       {/* Grid */}
-      <div
-        className="max-w-2xl mx-auto rounded-xl border border-[#2a2a2a] overflow-hidden"
-        style={{
-          display: "grid",
-          gridTemplateColumns: "2fr 2fr 1.5fr",
-          gridTemplateRows: `52px repeat(${features.length}, auto)`,
-        }}
-      >
+      <div className="max-w-2xl mx-auto overflow-x-auto pb-4">
+        <div
+          className="rounded-xl border border-[#2a2a2a] overflow-hidden min-w-[500px]"
+          style={{
+            display: "grid",
+            gridTemplateColumns: "2fr 2fr 1.5fr",
+            gridTemplateRows: `52px repeat(${features.length}, auto)`,
+          }}
+        >
 
         {/* Header Row */}
         <div
@@ -167,6 +168,7 @@ export default function Component6() {
             </React.Fragment>
           );
         })}
+        </div>
       </div>
     </section>
   );

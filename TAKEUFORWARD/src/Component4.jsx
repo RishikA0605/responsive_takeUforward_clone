@@ -13,9 +13,9 @@ export default function Component4() {
       </div>
 
       {/* STEP 3 — Cards row */}
-      <div className="flex items-center justify-center gap-1">
+      <div className="flex flex-col xl:flex-row items-center justify-center gap-6 xl:gap-1 mt-8 xl:mt-0">
         {/* ── CARD 1: Sprint Plan (left, white) ── */}
-        <div className="bg-white rounded-2xl p-6 w-90 flex flex-col gap-4">
+        <div className="bg-white rounded-2xl p-6 w-full max-w-[340px] xl:w-90 flex flex-col gap-4">
           {/* STEP 4 — Title + subtitle */}
           <h2 className="text-2xl font-bold text-gray-900">Sprint Plan</h2>
           <p className="text-sm text-gray-500 -mt-2">
@@ -103,8 +103,7 @@ export default function Component4() {
 
         {/* ── CARD 2: Pinnacle Plan (middle, orange, taller) ── */}
         <div
-          className="bg-[#ea753f] rounded-2xl p-6 w-90 flex flex-col gap-4 relative z-10 shadow-2xl"
-          style={{ marginTop: "-40px", marginBottom: "-40px" }}
+          className="bg-[#ea753f] rounded-2xl p-6 w-full max-w-[340px] xl:w-90 flex flex-col gap-4 relative z-10 shadow-2xl xl:-mt-10 xl:-mb-10"
         >
           {/* Most Popular badge */}
           <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-white text-[#a74b15] text-xs font-semibold px-4 py-1 rounded-full shadow">
@@ -187,7 +186,7 @@ export default function Component4() {
         {/* ── END CARD 2 ── */}
 
         {/* ── CARD 3: Enterprise Plan (right, white, no price box) ── */}
-        <div className="bg-white rounded-2xl p-6 w-90 flex flex-col gap-4">
+        <div className="bg-white rounded-2xl p-6 w-full max-w-[340px] xl:w-90 flex flex-col gap-4">
           {/* STEP 4 — Title + subtitle */}
           <h2 className="text-2xl font-bold text-gray-900">Enterprise Plan</h2>
           <p className="text-sm text-gray-500 -mt-2">

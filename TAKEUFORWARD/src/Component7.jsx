@@ -4,7 +4,7 @@ import { FaLinkedinIn, FaTwitter, FaInstagram, FaYoutube } from "react-icons/fa"
 export default function Component7() {
   return (
     <footer className="bg-[#0f0f12] text-gray-400 min-h-screen flex flex-col justify-end px-6 py-16">
-      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-5 gap-10">
+      <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-10">
 
         {/* Logo + Description */}
         <div className="md:col-span-1">

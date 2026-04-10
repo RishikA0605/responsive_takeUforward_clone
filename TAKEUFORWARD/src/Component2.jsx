@@ -43,7 +43,7 @@ const Component2 = () => {
 
 </div>
       {/* ── Stats Row ── */}
-      <div className="grid grid-cols-3 gap-8 md:gap-24 w-full max-w-3xl">
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 md:gap-24 w-full max-w-3xl text-center">
         {stats.map((stat, i) => (
           <StatCard key={i} {...stat} start={hasStarted} />
         ))}

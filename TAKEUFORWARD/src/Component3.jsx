@@ -116,42 +116,44 @@ export default function Component3() {
       
 
       {/* Panel */}
-      <div className="flex flex-wrap gap-8 items-center bg-[#000000] rounded-xl p-8">
+      <div className="flex flex-col md:flex-row gap-8 items-center bg-[#000000] rounded-xl p-6 md:p-8">
 
         {/* LEFT — text */}
-        <div className="flex-1 min-w-65">
+        <div className="flex-1 w-full md:min-w-65">
 
-          <h2 className="text-xl font-semibold text-[#e8712a] mb-2">
+          <h2 className="text-xl md:text-2xl font-semibold text-[#e8712a] mb-2 text-center md:text-left">
             {tab.title}
           </h2>
 
-          <p className="text-sm text-gray-400 leading-relaxed mb-4">
+          <p className="text-sm text-gray-400 leading-relaxed mb-4 text-center md:text-left">
             {tab.desc}
           </p>
 
           {/* Bullets with small circle */}
           <div className="flex flex-col gap-3 mb-6">
             {tab.bullets.map((b, i) => (
-              <div key={i} className="flex items-center gap-3">
+              <div key={i} className="flex items-start gap-3">
                 {/* Small orange circle */}
-                <span className="w-2 h-2 rounded-full bg-[#e8712a] shrink-0"></span>
+                <span className="w-2 h-2 rounded-full bg-[#e8712a] shrink-0 mt-1.5"></span>
                 <span className="text-sm text-gray-300">{b}</span>
               </div>
             ))}
           </div>
 
-          <button className="px-5 py-2.5 bg-[#e8712a] text-white text-sm font-semibold rounded-lg cursor-pointer">
-            {tab.btn} ›
-          </button>
+          <div className="flex justify-center md:justify-start">
+            <button className="px-5 py-2.5 bg-[#e8712a] text-white text-sm font-semibold rounded-lg cursor-pointer">
+              {tab.btn} ›
+            </button>
+          </div>
 
         </div>
 
         {/* RIGHT — image */}
-        <div className="flex-1 min-w-65 flex justify-center items-center">
+        <div className="flex-1 w-full md:min-w-65 flex justify-center items-center">
           <img
             src={tab.image}
             alt={tab.title}
-              className="w-full max-w-120 rounded-xl object-cover h-87.5"
+            className="w-full h-auto max-w-sm md:max-w-120 rounded-xl object-cover"
           />
         </div>
 
