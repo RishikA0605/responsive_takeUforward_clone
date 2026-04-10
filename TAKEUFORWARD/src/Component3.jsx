@@ -98,7 +98,7 @@ export default function Component3() {
 
       {/* Tab buttons */}
       
-     <div className="bg-[#2a1a10] rounded-2xl px-3 py-2 flex flex-wrap gap-2 items-center mb-5 w-fit mx-auto">
+     <div className="bg-[#2a1a10] rounded-2xl px-3 py-2 flex flex-wrap justify-center gap-2 items-center mb-5 w-full md:w-fit mx-auto">
   {tabs.map((t, i) => (
     <button
       key={i}

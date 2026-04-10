@@ -12,7 +12,7 @@ import Navbar1 from './Navbar1'
 
 const App = () => {
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col w-full overflow-x-hidden">
       <Navbar1 />   {/* Static — scroll hone par upar chala jaayega */}
       <Navbar />    {/* Scroll ke baad top pe fix ho jaayega */}
       <div className="flex flex-col">

@@ -6,9 +6,9 @@ const Component1 = () => {
       <h1 className="text-xs sm:text-sm bg-[#2f2f30] text-[#c9ccc9] text-center py-2 px-4 sm:px-5 border border-[#3a3a3a] rounded-full w-fit">
         Crafted by Top Engineers
       </h1>
-      <div className="font-bold text-4xl sm:text-5xl md:text-7xl text-amber-50 text-center flex flex-col items-center justify-center gap-2 md:gap-4 w-full">
+      <div className="font-bold text-3xl sm:text-5xl md:text-7xl text-amber-50 text-center flex flex-col items-center justify-center gap-2 md:gap-4 w-full">
         <div className="">Upskill yourself With </div>
-        <div className="font-bold text-4xl sm:text-5xl md:text-7xl text-amber-50 text-center flex items-center justify-center gap-2 md:gap-4 w-full">
+        <div className="font-bold text-3xl sm:text-5xl md:text-7xl text-amber-50 text-center flex items-center justify-center gap-2 md:gap-4 w-full">
           <div className="py-2 sm:py-3 md:py-4 px-3 sm:px-4 -skew-x-6 bg-[#e8712a] inline-block rounded-xl transform-[rotateY(20deg)]">
             Just One
           </div>
