@@ -20,11 +20,11 @@ const Component1 = () => {
       </p>
      
       </div>
-      <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 text-lg sm:text-2xl w-full sm:w-auto px-6 sm:px-0">
-     <button className="bg-[#141427] text-white py-2 px-6 rounded-md hover:bg-[#e8712a] transition-colors w-full sm:w-auto">
+      <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 text-base sm:text-2xl w-full sm:w-auto px-6 sm:px-0 mt-4 md:mt-0">
+     <button className="bg-[#141427] text-white py-3 sm:py-2 px-6 rounded-md hover:bg-[#e8712a] transition-colors w-full sm:w-auto">
         Explore Offerings
       </button>
-      <button className="bg-[#e8712a] border border-[#e8712a] text-white py-2 px-6  hover:bg-[#d13b16] hover:text-white transition-colors">Buy Now</button>
+      <button className="bg-[#e8712a] border border-[#e8712a] text-white py-3 sm:py-2 px-6 rounded-md hover:bg-[#d13b16] hover:text-white transition-colors w-full sm:w-auto">Buy Now</button>
     
       </div>
       </div>

@@ -97,12 +97,12 @@ const TestimonialCard = ({ testimonial }) => {
 
 export default function Component5() {
   return (
-    <section className="bg-[#1c1c1c] py-16 px-6 min-h-screen font-sans">
-      <div className="text-center mb-12">
-        <h2 className="text-5xl font-bold text-[#f0ede6] mb-2 tracking-tight">
-          What People Are <span className="text-[#e8673a]">Saying</span>
+    <section className="bg-[#1c1c1c] py-10 md:py-16 px-4 md:px-6 min-h-screen font-sans w-full overflow-hidden">
+      <div className="text-center mb-8 md:mb-12">
+        <h2 className="text-3xl md:text-5xl font-bold text-[#f0ede6] mb-2 tracking-tight">
+          What People Are <span className="text-[#e8673a] block sm:inline mt-1 sm:mt-0">Saying</span>
         </h2>
-        <p className="text-base text-[#888]">
+        <p className="text-sm md:text-base text-[#888] px-2">
           Real testimonials from our community of successful engineers
         </p>
       </div>

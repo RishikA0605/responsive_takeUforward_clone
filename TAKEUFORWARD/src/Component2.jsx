@@ -23,7 +23,7 @@ const Component2 = () => {
    return (
     <div
       ref={sectionRef}
-      className="bg-black flex flex-col items-center justify-center py-16 px-4 gap-12"
+      className="bg-black flex flex-col items-center justify-center py-10 md:py-16 px-4 gap-8 md:gap-12"
     >
      {/* Dashboard Image with orange border glow */}
 <div className="relative w-full max-w-4xl">
@@ -43,7 +43,7 @@ const Component2 = () => {
 
 </div>
       {/* ── Stats Row ── */}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 md:gap-24 w-full max-w-3xl text-center">
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 md:gap-24 w-full max-w-3xl text-center mt-6 md:mt-0">
         {stats.map((stat, i) => (
           <StatCard key={i} {...stat} start={hasStarted} />
         ))}
@@ -89,7 +89,7 @@ const StatCard = ({ value, suffix, label, start }) => {
   const count = useCountUp(value, 2000, start);
   return (
     <div className="flex flex-col items-center gap-2">
-      <span className="text-white font-bold text-5xl md:text-6xl">
+      <span className="text-white font-bold text-4xl sm:text-5xl md:text-6xl">
         {count.toLocaleString()}{suffix}
       </span>
       <span className="text-[#555] text-sm md:text-base">{label}</span>

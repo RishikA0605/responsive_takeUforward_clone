@@ -59,15 +59,15 @@ const CrossIcon = () => (
 
 export default function Component6() {
   return (
-    <section className="bg-[#000000] min-h-screen py-14 px-4 font-sans">
+    <section className="bg-[#000000] min-h-screen py-10 md:py-14 px-4 font-sans w-full overflow-hidden">
 
       {/* Heading */}
-      <div className="text-center mb-10">
-        <h2 className="text-3xl font-bold mb-2 tracking-tight">
+      <div className="text-center mb-8 md:mb-10">
+        <h2 className="text-2xl md:text-3xl font-bold mb-2 tracking-tight">
           <span className="text-white">Compare </span>
           <span className="text-[#e8673a]">What You Learn</span>
         </h2>
-        <p className="text-xs text-gray-500">
+        <p className="text-xs md:text-sm text-gray-500">
           See how TUF stands out from other platforms
         </p>
       </div>

@@ -89,11 +89,11 @@ export default function Component3() {
   return (
     
     <div className="bg-[#1d1c20] ">
-        <div className="flex flex-col items-center justify-center py-16 px-4 gap-10">
+        <div className="flex flex-col items-center justify-center py-10 md:py-16 px-4 gap-8 md:gap-10">
       {/* Heading */}
-      <h1 className="text-center text-5xl font-bold mb-8 text-[rgb(252,249,249)]">
+      <h1 className="text-center text-3xl md:text-5xl font-bold mb-4 md:mb-8 text-[rgb(252,249,249)]">
         Everything You Need to{" "}
-        <span className="text-[#e8712a] text-5xl">Crack Interviews</span>
+        <span className="text-[#e8712a] text-3xl md:text-5xl block sm:inline mt-2 sm:mt-0">Crack Interviews</span>
       </h1>
 
       {/* Tab buttons */}
@@ -116,10 +116,10 @@ export default function Component3() {
       
 
       {/* Panel */}
-      <div className="flex flex-col md:flex-row gap-8 items-center bg-[#000000] rounded-xl p-6 md:p-8">
+      <div className="flex flex-col md:flex-row gap-8 items-center bg-[#000000] rounded-xl p-4 sm:p-6 md:p-8 w-full max-w-5xl">
 
         {/* LEFT — text */}
-        <div className="flex-1 w-full md:min-w-65">
+        <div className="flex-1 w-full md:w-1/2">
 
           <h2 className="text-xl md:text-2xl font-semibold text-[#e8712a] mb-2 text-center md:text-left">
             {tab.title}
@@ -149,11 +149,11 @@ export default function Component3() {
         </div>
 
         {/* RIGHT — image */}
-        <div className="flex-1 w-full md:min-w-65 flex justify-center items-center">
+        <div className="flex-1 w-full md:w-1/2 flex justify-center items-center">
           <img
             src={tab.image}
             alt={tab.title}
-            className="w-full h-auto max-w-sm md:max-w-120 rounded-xl object-cover"
+            className="w-full h-auto max-w-[280px] sm:max-w-sm md:max-w-lg rounded-xl object-cover"
           />
         </div>
 

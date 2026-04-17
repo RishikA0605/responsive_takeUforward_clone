@@ -1,13 +1,13 @@
 export default function Component4() {
   return (
     // STEP 1 — Page wrapper
-    <div className="bg-black  min-h-screen flex flex-col items-center justify-center px-6 py-16">
+    <div className="bg-black  min-h-screen flex flex-col items-center justify-center px-4 sm:px-6 py-10 md:py-16">
       {/* STEP 2 — Heading + subtitle */}
-      <div className="text-center mb-12">
-        <h1 className="text-5xl font-bold text-white">
+      <div className="text-center mb-8 md:mb-12">
+        <h1 className="text-3xl md:text-5xl font-bold text-white">
           Choose Your <span className="text-[#e8712a]">Plan</span>
         </h1>
-        <p className="text-gray-400 text-sm mt-2">
+        <p className="text-gray-400 text-xs sm:text-sm mt-2 px-2">
           Select the perfect plan for your coding journey
         </p>
       </div>
